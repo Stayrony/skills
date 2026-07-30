@@ -1,0 +1,23 @@
+{
+  "name": "stayrony-skills",
+  "version": "0.1.0",
+  "description": "Agent skills for Dart/Flutter engineering — verification gates, codegen triage and more.",
+  "author": {
+    "name": "Anastasia Miziumska",
+    "url": "https://github.com/Stayrony"
+  },
+  "homepage": "https://github.com/Stayrony/skills",
+  "repository": "https://github.com/Stayrony/skills",
+  "license": "MIT",
+  "keywords": [
+    "engineering",
+    "skills",
+    "dart",
+    "flutter",
+    "codegen",
+    "testing"
+  ],
+  "skills": [
+    "./skills/engineering/dart-green"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "stayrony",
+  "owner": {
+    "name": "Anastasia Miziumska",
+    "url": "https://github.com/Stayrony"
+  },
+  "description": "Anastasia Miziumska's agent skills, as an installable Claude Code plugin.",
+  "plugins": [
+    {
+      "name": "stayrony-skills",
+      "source": "./",
+      "description": "Agent skills for Dart/Flutter engineering — verification gates, codegen triage and more.",
+      "category": "engineering",
+      "keywords": [
+        "engineering",
+        "skills",
+        "dart",
+        "flutter",
+        "codegen"
+      ]
+    }
+  ]
+}
